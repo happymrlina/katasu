@@ -1,3 +1,3 @@
-# 落書きです
+# SmilePresentation
 
-## [jsラクガキ](https://shiv3.github.io/rakugaki/)
+## [jsラクガキ](https://shiv3.github.io/SmilePresentation/)
