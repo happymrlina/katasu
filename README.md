@@ -1,3 +1,3 @@
-# lazy-bear
+# katasu
 
 ## [jsラクガキ](https://shiv3.github.io/SmilePresentation/)
